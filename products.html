@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinix Roastery - Product</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="brand-logo">
+                <div class="logo-img-box">
+                    <img src="img/logo.png" alt="Logo">
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Product</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container" style="padding: 60px 0;">
+        <h2 class="section-title">Katalog Produk Kopi</h2>
+        <p class="section-subtitle">Pilih kopi favoritmu - Setiap produk sudah tersedia detail informasi</p>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="img/arabica-gayo.jpg" alt="Kopi">
+                <div class="product-info">
+                    <div class="product-name">Arabica Gayo</div>
+                    <span class="product-price">Rp 150.000 (500 gr)</span>
+                    <div class="card-buttons">
+                        <button class="btn-card-white" onclick="openModal('Arabica Gayo', '150.000', 'Body tebal, aroma rempah kuat.', 'Low', 'Giling Basah', 'Spice, Dark Choco', 'img/arabica-gayo.jpg')">Lihat Detail</button>
+                        <a href="https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC" target="_blank" class="btn-card-white">Pesan</a>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="img/sumatra-mandheling.jpg" alt="Kopi">
+                <div class="product-info">
+                    <div class="product-name">Sumatra Mandheling</div>
+                    <span class="product-price">Rp 250.000 (500 gr)</span>
+                    <div class="card-buttons">
+                        <button class="btn-card-white" onclick="openModal('Sumatra Mandheling', '250.000', 'Earthy dan intense, klasik Sumatra.', 'Low', 'Semi Washed', 'Herbal, Cedar', 'img/sumatra-mandheling.jpg')">Lihat Detail</button>
+                        <a href="https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC" target="_blank" class="btn-card-white">Pesan</a>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="img/arabica-kintamani.jpg" alt="Kopi">
+                <div class="product-info">
+                    <div class="product-name">Arabica Kintamani</div>
+                    <span class="product-price">Rp 120.000 (500 gr)</span>
+                    <div class="card-buttons">
+                        <button class="btn-card-white" onclick="openModal('Arabica Kintamani', '120.000', 'Segar dengan aroma jeruk khas Bali.', 'High', 'Full Washed', 'Citrus, Brown Sugar', 'img/arabica-kintamani.jpg')">Lihat Detail</button>
+                        <a href="https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC" target="_blank" class="btn-card-white">Pesan</a>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="img/vietnam-robusta.jpg" alt="Kopi">
+                <div class="product-info">
+                    <div class="product-name">Vietnam Robusta</div>
+                    <span class="product-price">Rp 90.000 (500 gr)</span>
+                    <div class="card-buttons">
+                        <button class="btn-card-white" onclick="openModal('Vietnam Robusta', '90.000', 'Bold, strong, cocok untuk kopi susu.', 'Low', 'Natural', 'Dark Cocoa, Nutty', 'img/vietnam-robusta.jpg')">Lihat Detail</button>
+                        <a href="https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC" target="_blank" class="btn-card-white">Pesan</a>
+                    </div>
+                </div>
+            </div>
+             <div class="product-card">
+                <img src="img/house-blend.jpg" alt="Kopi">
+                <div class="product-info">
+                    <div class="product-name">House Blend</div>
+                    <span class="product-price">Rp 200.000 (500 gr)</span>
+                    <div class="card-buttons">
+                        <button class="btn-card-white" onclick="openModal('House Blend', '200.000', 'Racikan spesial Vinix Roastery.', 'Medium', 'Blend', 'Caramel, Nutty', 'img/house-blend.jpg')">Lihat Detail</button>
+                        <a href="https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC" target="_blank" class="btn-card-white">Pesan</a>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="img/toraja-sapan.jpg" alt="Kopi">
+                <div class="product-info">
+                    <div class="product-name">Toraja Sapan</div>
+                    <span class="product-price">Rp 180.000 (500 gr)</span>
+                    <div class="card-buttons">
+                        <button class="btn-card-white" onclick="openModal('Toraja Sapan', '180.000', 'Aroma herbal yang khas dengan rasa clean dan complex.', 'Low', 'Fully Washed', 'Herbal, Fruity', 'img/toraja-sapan.jpg')">Lihat Detail</button>
+                        <a href="https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC" target="_blank" class="btn-card-white">Pesan</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-left">
+                <img id="m-img" src="" alt="Kopi" class="modal-img">
+            </div>
+            <div class="modal-right">
+                <h2 class="modal-title" id="m-name">Detail Product</h2>
+                
+                <div class="spec-table">
+                    <div class="spec-row"><span class="spec-label">Harga:</span> <span class="spec-value" id="m-price">-</span></div>
+                    <div class="spec-row"><span class="spec-label">Berat Bersih:</span> <span class="spec-value">500 gr</span></div>
+                    <div class="spec-row"><span class="spec-label">Roast Level:</span> <span class="spec-value">Medium Dark</span></div>
+                    <div class="spec-row"><span class="spec-label">Proses:</span> <span class="spec-value" id="m-proc">-</span></div>
+                    <div class="spec-row"><span class="spec-label">Acidity:</span> <span class="spec-value" id="m-acid">-</span></div>
+                    <div class="spec-row"><span class="spec-label">Notes:</span> <span class="spec-value" id="m-notes">-</span></div>
+                </div>
+
+                <p class="modal-desc" id="m-desc">Deskripsi Kopi...</p>
+
+                <div class="modal-btns">
+                    <a href="#" id="m-wa" target="_blank" class="btn-modal-action">Pesan Sekarang</a>
+                    <button class="btn-modal-action" onclick="closeModal()">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-item">
+                    <h4>Alamat</h4>
+                    <p>Jalan Taman Surya No. 1, Ketabang,<br>Kecamatan Genteng, Surabaya</p>
+                </div>
+                <div class="footer-item">
+                    <h4>Kontak Kami</h4>
+                    <p><i class="fab fa-whatsapp"></i> +62 8889 9911</p>
+                </div>
+                <div class="footer-item">
+                    <h4>Email</h4>
+                    <p>vinixroastery@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function openModal(name, price, desc, acid, proc, notes, imgSrc) {
+            document.getElementById('m-name').innerText = name;
+            document.getElementById('m-price').innerText = "Rp " + price;
+            document.getElementById('m-desc').innerText = desc;
+            document.getElementById('m-acid').innerText = acid;
+            document.getElementById('m-proc').innerText = proc;
+            document.getElementById('m-notes').innerText = notes;
+            document.getElementById('m-img').src = imgSrc;
+            document.getElementById('m-wa').href = "https://chat.whatsapp.com/FTIHZ4ILKFr4kYSMF3JwXC";
+            document.getElementById('productModal').style.display = "block";
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeModal() {
+            document.getElementById('productModal').style.display = "none";
+            document.body.style.overflow = "auto";
+        }
+
+        window.onclick = function(event) {
+            if (event.target == document.getElementById('productModal')) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>
